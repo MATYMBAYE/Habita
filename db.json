@@ -1,0 +1,103 @@
+{
+  "clients": [
+    {
+      "id": "79",
+      "nom": "fatim",
+      "email": "fatim@gmail.com",
+      "telephone": "778909011"
+    },
+    {
+      "id": "575",
+      "nom": "abdallah",
+      "email": "abd@gmail.com",
+      "telephone": "778909000"
+    },
+    {
+      "id": "443",
+      "nom": "maty",
+      "email": "mbaye@gmail.com",
+      "telephone": "77899000"
+    },
+    {
+      "id": "431",
+      "nom": "amsa",
+      "email": "amsa@gmail.com",
+      "telephone": "77899000"
+    },
+    {
+      "id": "145",
+      "nom": "amsa",
+      "email": "awwa@gmail.com",
+      "telephone": "778990022"
+    }
+  ],
+  "proprietes": [
+    {
+      "titre": "cisse",
+      "type": "maison",
+      "adresse": "thies",
+      "prix": 400,
+      "superficie": 778,
+      "description": "amourrr",
+      "proprietaire": "modou",
+      "id": "460"
+    },
+    {
+      "id": "103",
+      "titre": "maty",
+      "type": "appart",
+      "adresse": "thies",
+      "prix": 123,
+      "superficie": 300,
+      "description": "bvvcc",
+      "proprietaire": "NDAO"
+    }
+  ],
+  "contrats": [
+    {
+      "clientId": 79,
+      "proprieteId": 103,
+      "typeContrat": "Vente",
+      "dateDebut": "2025-11-01",
+      "dateFin": "2025-10-22",
+      "montant": 8000002,
+      "description": "pos toi",
+      "id": "5460"
+    },
+    {
+      "clientId": 431,
+      "proprieteId": 103,
+      "typeContrat": "Location",
+      "dateDebut": "2025-10-25",
+      "dateFin": "2025-10-29",
+      "montant": 23300,
+      "description": "zffgfg",
+      "id": "7220"
+    },
+    {
+      "clientId": 575,
+      "proprieteId": 460,
+      "typeContrat": "Vente",
+      "dateDebut": "2025-10-25",
+      "dateFin": "2025-11-08",
+      "montant": 344400,
+      "description": "aaa",
+      "id": "9162"
+    }
+  ],
+  "users": [
+    {
+      "id": "100",
+      "username": "admin",
+      "password": "1234"
+    },
+    {
+      "id": "202",
+      "username": "maty",
+      "password": "abcd"
+    },
+    {
+      "id": "a7ee"
+    }
+  ]
+}

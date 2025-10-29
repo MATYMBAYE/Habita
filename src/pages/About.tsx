@@ -1,7 +1,7 @@
 import { Award, Users, TrendingUp, Heart, Target, Shield } from "lucide-react";
 import { motion } from "framer-motion";
 // import Card from "../components/ui/Card";
-import Button from "../components/ui/Button";
+
 import { Link } from "react-router-dom";
 const team = [
   {

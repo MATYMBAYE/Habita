@@ -60,13 +60,13 @@ const AdminLayout: React.FC = () => {
               <FileText className="w-5 h-5" />
               Contrats
             </Link>
-<Link
-  to="/logout"
-  className="flex items-center gap-3 px-4 py-2 rounded-lg hover:bg-[#f7b79c] hover:text-[#14204D] transition"
+<button
+  onClick={handleLogout}
+  className="flex items-center gap-3 px-4 py-2 rounded-lg hover:bg-[#f7b79c] hover:text-[#14204D] transition w-full text-left"
 >
   <LogOut className="w-4 h-4" />
   Déconnexion
-</Link>
+</button>
 
           </nav>
         </div>
