@@ -52,7 +52,7 @@ const Contrats: React.FC = () => {
   const [editingId, setEditingId] = useState<number | null>(null);
   const [showModal, setShowModal] = useState(false);
 
-  const API_URL = "http://localhost:3000";
+  const API_URL = "https://backend-lyp0.onrender.com";
 
   const fetchData = async () => {
     const [resClients, resProprietes, resContrats] = await Promise.all([

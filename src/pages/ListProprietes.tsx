@@ -29,7 +29,7 @@ const ListProprietes: React.FC = () => {
   const [description, setDescription] = useState("");
   const [proprietaire, setProprietaire] = useState("");
 
-  const API_URL = "http://localhost:3000";
+  const API_URL = "https://backend-lyp0.onrender.com";
 
   // récupère les propriétés
   const getProprietes = async () => {

@@ -38,7 +38,7 @@ const AdminDashboard: React.FC = () => {
   const [nbClients, setNbClients] = useState(0);
   const [nbVisites, setNbVisites] = useState(0);
 
-  const API_URL = "http://localhost:3000";
+  const API_URL = "https://backend-lyp0.onrender.com";
 
   const fetchData = async () => {
     try {

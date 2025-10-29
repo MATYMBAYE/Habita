@@ -13,7 +13,7 @@ const ListClients: React.FC = () => {
   const [showAddModal, setShowAddModal] = useState(false);
   const [searchTerm, setSearchTerm] = useState("");
 
-  const API_URL = "http://localhost:3000";
+  const API_URL = "https://backend-lyp0.onrender.com";
 
   // 🔹 Récupération des clients
   const getClients = async () => {

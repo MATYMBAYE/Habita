@@ -12,7 +12,7 @@ const Login: React.FC = () => {
   const { login } = useAuth();
   const navigate = useNavigate();
 
-  const API_URL = "http://localhost:3000/users";
+  const API_URL = "https://backend-lyp0.onrender.com/users";
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
